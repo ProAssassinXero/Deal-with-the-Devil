@@ -7,6 +7,10 @@ public class Main_Menu : MonoBehaviour
     {
         SceneManager.LoadScene(1);
     }
+    public void ResetGame()
+    {
+        SceneManager.LoadScene(0);
+    }
 
     // Quit the game
     public void QuitGame()
